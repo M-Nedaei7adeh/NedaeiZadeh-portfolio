@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>CONTACT ME</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-container">
+      <a class="brand" href="index.html">MOHAMMAD</a>
+      <button id="nav-toggle" aria-label="OPEN AND CLOCE MENU">☰</button>
+      <nav id="main-nav" class="nav">
+        <ul>
+          <li><a href="index.html">HOME</a></li>
+          <li><a href="about.html">ABOUT ME</a></li>
+          <li><a href="projects.html">PROJECTS</a></li>
+          <li><a href="contact.html">CONTACT ME</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="container content">
+      <h2>CONTACT ME</h2>
+      <p>EMAIL : mohammad.nedaezadeh@gmail.com/namber : 09300570183
+      </p>
+
+      <form id="contactForm" onsubmit="handleContact(event)">
+        <label for="name">NAME</label>
+        <input id="name" name="name" placeholder="ENTER YOUR NAME" required>
+
+        <label for="email">EMAIL</label>
+        <input id="email" name="email" type="email" placeholder="ENTER YOUR EMAIL" required>
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" placeholder="SEND YOUR MESSAGE" required></textarea>
+
+        <button type="submit">SEND MESSAGE</button>
+      </form>
+
+
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>©Nedaei7adeh</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
